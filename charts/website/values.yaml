@@ -1,0 +1,6 @@
+image:
+  repository: anp-website
+  tag: dev
+  pullPolicy: IfNotPresent
+service:
+  port: 8080

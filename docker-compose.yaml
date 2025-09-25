@@ -1,0 +1,11 @@
+services:
+  website:
+    image: anp-website:dev
+    build:
+      context: ./apps/website
+    ports: ["8080:8080"]
+  api:
+    image: anp-api:dev
+    build:
+      context: ./apps/api
+    ports: ["8081:8081"]
